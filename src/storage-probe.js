@@ -51,7 +51,6 @@ async function searchTracks(query, limit = 60, context) {
     // Check only whether common runtime interfaces exist. Do not read user data.
     check('AsyncStorage (global)', function () { return typeof AsyncStorage; });
     check('NativeModules (global)', function () { return typeof NativeModules; });
-    check('require (global)', function () { return typeof require; });
     check('__turboModuleProxy (global)', function () { return typeof __turboModuleProxy; });
     check('nativeModuleProxy (global)', function () { return typeof nativeModuleProxy; });
     check('__fbBatchedBridge (global)', function () { return typeof __fbBatchedBridge; });
@@ -69,7 +68,7 @@ async function searchTracks(query, limit = 60, context) {
         });
 
         const interesting = names.filter(function (name) {
-            return /(storage|native|module|bridge|react|async|file|filesystem|sqlite|realm|database|mmkv|turbo|batched|expo|require|playlist|library|local|persist)/i.test(name);
+            return /(storage|native|module|bridge|react|async|file|filesystem|sqlite|realm|database|mmkv|turbo|batched|expo|playlist|library|local|persist)/i.test(name);
         });
 
         add('Relevant global property names', interesting.length ? interesting.join(', ') : '(none found)');
