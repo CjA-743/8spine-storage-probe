@@ -6,11 +6,11 @@
       "pkg": "com.8spine.module.eightspine.storage.probe",
       "file": "8spine-storage-probe.8spine",
       "download": "8spine-storage-probe.8spine",
-      "version": "v1.2.0",
-      "code": 120,
+      "version": "v1.3.0",
+      "code": 130,
       "type": "MODULE",
       "author": "OpenAI",
-      "description": "READ-ONLY INSPECTION OF THE DOCUMENTED CONTEXT OBJECT PASSED TO MODULE METHODS.",
+      "description": "READ-ONLY INSPECTION OF PROPERTY NAMES AND VALUE TYPES ON MODULE CONTEXT INTERFACES.",
       "tags": [
         "DIAGNOSTIC",
         "READ ONLY"
@@ -18,7 +18,7 @@
       "featured": false,
       "trusted": false,
       "nsfw": false,
-      "size": 2366,
+      "size": 2426,
       "lang": "all",
       "folder": "dist",
       "sources": [
