@@ -1,13 +1,11 @@
 # 8SPINE Storage Probe
 
-Read-only diagnostic module for the 8SPINE JavaScript module runtime.
+Version 1.1.0 is a minimal compatibility test using only the documented 8SPINE module interface.
 
-## Add to 8SPINE
-
-Use the raw source catalog URL:
+Add this catalog URL in 8SPINE:
 
 `https://raw.githubusercontent.com/CjA-743/8spine-storage-probe/main/dist/module-source.json`
 
-Enable **8SPINE Storage Probe**, then search for any term to display the diagnostic results.
+Enable **8SPINE Storage Probe** and search for any term. One test result should appear if the module is loaded and its search method runs.
 
-The module only checks JavaScript global availability and lists names of potentially relevant global properties. It does not inspect playlist contents, access storage records, or change anything.
+This module does not inspect or alter application storage, playlists, or private runtime objects.
