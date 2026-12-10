@@ -1,0 +1,34 @@
+{
+  "category:modules": [
+    {
+      "id": "eightspine-storage-probe",
+      "name": "8SPINE STORAGE PROBE",
+      "pkg": "com.8spine.module.eightspine.storage.probe",
+      "file": "8spine-storage-probe.8spine",
+      "download": "8spine-storage-probe.8spine",
+      "version": "v1.0.0",
+      "code": 100,
+      "type": "MODULE",
+      "author": "OpenAI",
+      "description": "READ-ONLY DIAGNOSTIC FOR CHECKING MODULE RUNTIME ACCESS.",
+      "tags": [
+        "DIAGNOSTIC",
+        "READ ONLY"
+      ],
+      "featured": false,
+      "trusted": false,
+      "nsfw": false,
+      "size": 3885,
+      "lang": "all",
+      "folder": "dist",
+      "sources": [
+        {
+          "name": "8SPINE STORAGE PROBE",
+          "lang": "all",
+          "id": "eightspine-storage-probe",
+          "baseUrl": "."
+        }
+      ]
+    }
+  ]
+}
