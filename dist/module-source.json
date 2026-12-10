@@ -6,11 +6,11 @@
       "pkg": "com.8spine.module.eightspine.storage.probe",
       "file": "8spine-storage-probe.8spine",
       "download": "8spine-storage-probe.8spine",
-      "version": "v1.0.0",
-      "code": 100,
+      "version": "v1.1.0",
+      "code": 110,
       "type": "MODULE",
       "author": "OpenAI",
-      "description": "READ-ONLY DIAGNOSTIC FOR CHECKING MODULE RUNTIME ACCESS.",
+      "description": "MINIMAL COMPATIBILITY TEST USING ONLY THE DOCUMENTED 8SPINE MODULE INTERFACE.",
       "tags": [
         "DIAGNOSTIC",
         "READ ONLY"
@@ -18,7 +18,7 @@
       "featured": false,
       "trusted": false,
       "nsfw": false,
-      "size": 3806,
+      "size": 985,
       "lang": "all",
       "folder": "dist",
       "sources": [
